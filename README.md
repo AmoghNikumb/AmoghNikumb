@@ -70,6 +70,8 @@
 
 <div align="center">
 
+<img src="assets/github-graph.svg" width="100%" alt="Animated GitHub contribution graph showing contributions over the last year and current streak" />
+
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=AmoghNikumb&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmoghNikumb&layout=compact&theme=tokyonight&hide_border=true" />
 
